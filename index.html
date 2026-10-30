@@ -46,7 +46,7 @@ const CONFIG = {
   COLORING: { book1: "https://www.amazon.com/dp/B0HDSHW45R", book2: "https://www.amazon.com/dp/B0HFDSSNSN", book3: "https://www.amazon.com/dp/B0HFWFBH8Y" },          // ← 填色簿上架後貼 Amazon link
   APP_PAGE:         "https://ncairay.github.io/spellbee/",
   EXAMPAPER_IOS:    "https://apps.apple.com/hk/app/id6807743684",   // 出卷皇 App Store
-  EXAMPAPER_ANDROID:"",                                              // ← Play 上架後填
+  EXAMPAPER_ANDROID:"https://play.google.com/store/apps/details?id=hk.ncaism.exampaper",   // 出卷皇 Google Play
   SPELLBEE_IOS:     "https://apps.apple.com/hk/app/id6760842186",   // 默書皇 App Store
   SPELLBEE_ANDROID: "",
   SOCIAL: { instagram: "https://www.instagram.com/ncairay/", facebook: "https://www.facebook.com/spellbeelearning", threads: "", x: "", youtube: "" }  // ← 開咗帳戶就填
@@ -346,7 +346,7 @@ const CONFIG = {
     : '<span class="en">Also on Apple Books outside Hong Kong, Singapore and Taiwan.</span><span class="zh">香港、新加坡、台灣以外亦有 Apple Books 版。</span>';
   if(!CONFIG.GOOGLE_PLAY) $('#storeNote').innerHTML += '<br><span class="en">Google Play link coming shortly.</span><span class="zh">Google Play link 稍後補上。</span>';
 
-  $('#exampaperBtns').innerHTML=[btn(CONFIG.EXAMPAPER_IOS,'Download on the App Store','App Store 下載','iPhone / iPad · 免費'), btn(CONFIG.EXAMPAPER_ANDROID,'Android','Android 版','coming soon · 製作中','ghost')].join('');
+  $('#exampaperBtns').innerHTML=[btn(CONFIG.EXAMPAPER_IOS,'Download on the App Store','App Store 下載','iPhone / iPad · 免費'), btn(CONFIG.EXAMPAPER_ANDROID,'Get it on Google Play','Google Play 下載','Android · 免費','ghost')].join('');
   $('#spellbeeBtns').innerHTML=[btn(CONFIG.SPELLBEE_IOS,'Download on the App Store','App Store 下載','iPhone / iPad · 免費'), btn(CONFIG.SPELLBEE_ANDROID,'Android','Android 版','coming soon · 製作中','ghost')].join('');
   $('#samplerBtn').href=CONFIG.SAMPLER_PDF; $('#samplerBtn2').href=CONFIG.SAMPLER_PDF;
   $('#waBtn').href='https://wa.me/'+CONFIG.WHATSAPP+'?text='+encodeURIComponent('你好，我想買書：\n書名／數量：\n順豐站或智能櫃地址：');

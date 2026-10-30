@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出卷皇 ExamPaper King — 下載</title>
+<meta name="description" content="出卷皇：小學練習卷生成器，小三至小六，中英數一分鐘出一份新卷連答案卷。">
+
+<!-- ============================================================
+     ⚙️ 唯一需要改嘅地方 — 全部設定集中喺呢度
+     iOS 同 Android 都已上架。換 link 改呢度就得，
+     已經印咗嘅 QR 唔使重印。
+     ============================================================ -->
+<script>
+const CONFIG = {
+  IOS_URL:     "https://apps.apple.com/hk/app/id6807743684",
+  ANDROID_URL: "https://play.google.com/store/apps/details?id=hk.ncaism.exampaper",
+  ANDROID_LIVE: true,
+  AUTO_REDIRECT: true       // iOS 自動跳；想淨係顯示按鈕就改 false
+};
+</script>
+
+<style>
+  :root{
+    --ink:#2B2B2B; --paper:#FDF8EC; --gold:#1F544A;
+    --muted:#7A7368; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang HK","Microsoft JhengHei",sans-serif;
+    background:var(--paper); color:var(--ink);
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    padding:24px; line-height:1.65;
+  }
+  .card{
+    background:var(--card); max-width:420px; width:100%;
+    border:3px solid var(--gold); border-radius:20px;
+    padding:36px 28px; text-align:center;
+    box-shadow:0 4px 24px rgba(0,0,0,.06);
+  }
+  .logo{line-height:1; margin-bottom:14px}
+  .logo img{width:72px; height:72px; border-radius:16px}
+  h1{font-size:26px; font-weight:800; margin-bottom:6px; letter-spacing:.5px}
+  .tag{color:var(--muted); font-size:15px; margin-bottom:26px}
+  .btn{
+    display:block; width:100%; padding:16px 20px; margin:10px 0;
+    border-radius:12px; text-decoration:none; font-weight:700; font-size:17px;
+    border:2px solid var(--ink); background:var(--ink); color:#fff;
+    transition:transform .12s ease, opacity .12s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn.ghost{background:transparent; color:var(--ink)}
+  .btn.soon{
+    background:#F0EDE6; color:var(--muted); border-color:#DDD7CC;
+    cursor:default; font-weight:600;
+  }
+  .sub{font-size:13px; font-weight:400; opacity:.75; display:block; margin-top:3px}
+  .note{margin-top:22px; font-size:13px; color:var(--muted); line-height:1.6}
+  .en{font-size:13px; color:var(--muted); margin-top:2px}
+  .redirecting{font-size:14px; color:var(--muted); margin-bottom:16px; display:none}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo"><img src="../assets/exampaper-icon.png" alt="出卷皇"></div>
+  <h1>出卷皇</h1>
+  <div class="tag">
+    一分鐘一份新卷・小三至小六
+    <div class="en">Primary practice paper generator</div>
+  </div>
+
+  <div class="redirecting" id="redir">正在為你開啟 App Store…</div>
+  <div id="buttons"></div>
+
+  <div class="note" id="note"></div>
+</div>
+
+<script>
+(function(){
+  const ua = navigator.userAgent || "";
+  const isIOS = /iPad|iPhone|iPod/.test(ua) ||
+                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const isAndroid = /Android/i.test(ua);
+  const box = document.getElementById('buttons');
+  const note = document.getElementById('note');
+
+  function btn(href, label, sub, cls){
+    if(!href) return `<div class="btn soon">${label}<span class="sub">${sub}</span></div>`;
+    return `<a class="btn ${cls||''}" href="${href}">${label}<span class="sub">${sub}</span></a>`;
+  }
+
+  const iosBtn = btn(CONFIG.IOS_URL, "iPhone / iPad 下載", "Download on the App Store");
+  const androidBtn = CONFIG.ANDROID_LIVE && CONFIG.ANDROID_URL
+      ? btn(CONFIG.ANDROID_URL, "Android 下載", "Get it on Google Play", "ghost")
+      : btn(null, "Android 版製作中", "Android version coming soon");
+
+  if (isIOS) {
+    box.innerHTML = iosBtn;
+    note.innerHTML = "如果冇自動跳轉，請撳上面個掣。<br><span style='opacity:.8'>Tap the button if it doesn't open automatically.</span>";
+    if (CONFIG.AUTO_REDIRECT) {
+      document.getElementById('redir').style.display = 'block';
+      setTimeout(function(){ location.replace(CONFIG.IOS_URL); }, 900);
+    }
+  } else if (isAndroid) {
+    box.innerHTML = androidBtn;
+    if (CONFIG.ANDROID_LIVE && CONFIG.ANDROID_URL) {
+      note.innerHTML = "如果冇自動跳轉，請撳上面個掣。";
+      if (CONFIG.AUTO_REDIRECT) {
+        document.getElementById('redir').textContent = "正在為你開啟 Google Play…";
+        document.getElementById('redir').style.display = 'block';
+        setTimeout(function(){ location.replace(CONFIG.ANDROID_URL); }, 900);
+      }
+    } else {
+      note.innerHTML = "Android 版仲趕緊工，好快同大家見面。<br><span style='opacity:.8'>The Android version is on its way.</span><br><br>而家可以喺 iPhone / iPad 上面玩。";
+      box.innerHTML += btn(CONFIG.IOS_URL, "睇吓 iOS 版", "View on the App Store", "ghost");
+    }
+  } else {
+    box.innerHTML = iosBtn + androidBtn;
+    note.innerHTML = "用手機掃 QR code，會自動幫你揀啱個版本。<br><span style='opacity:.8'>Scan the QR code on your phone.</span>";
+  }
+})();
+</script>
+</body>
+</html>
