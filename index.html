@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpellBee Learning｜出卷皇 小學練習卷生成器 · 默書皇 · The Watson Watch</title>
-<meta name="description" content="出卷皇：一分鐘出一份小三至小六中英數練習卷連答案卷，免費下載數學練習卷。默書皇 SpellBee 粵普英三語默書 App。The Watson Watch — a Hong Kong mystery for ages 9–12。Apps and books for Hong Kong kids.">
+<title>SpellBee Learning｜出卷皇 小學練習卷生成器 · 默書皇 · 書頭鷹 · The Watson Watch</title>
+<meta name="description" content="出卷皇：一分鐘出一份小三至小六中英數練習卷連答案卷，免費下載數學練習卷。默書皇 SpellBee 粵普英三語默書 App。書頭鷹 Owl &amp; Me：幫家長安排小朋友溫習，App Store 免費下載。The Watson Watch — a Hong Kong mystery for ages 9–12，第一至五集已出版。Apps and books for Hong Kong kids.">
 <link rel="canonical" href="https://ncairay.github.io/spellbee-learning/">
 <link rel="icon" href="favicon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="SpellBee Learning — The Watson Watch, Book 1 out now">
+<meta property="og:title" content="SpellBee Learning — The Watson Watch, Books 1–5 out now">
 <meta property="og:description" content="A Hong Kong mystery for ages 9–12. Sherlock Holmes, a noodle stall in Sai Ying Pun, and a jade dragon that walked out of a locked shop. Read chapters 1–3 free.">
 <meta property="og:url" content="https://ncairay.github.io/spellbee-learning/">
 <meta property="og:image" content="https://ncairay.github.io/spellbee-learning/assets/og.jpg">
@@ -21,7 +21,10 @@
  {"@type":"SoftwareApplication","name":"出卷皇 ExamPaper King","alternateName":"出卷皇","applicationCategory":"EducationalApplication","operatingSystem":"iOS","url":"https://apps.apple.com/hk/app/id6807743684","description":"小學練習卷生成器：揀年級（小三至小六）、科目（中文、英文、數學）同題型，一分鐘出一份練習卷連答案卷 PDF。每月 3 份免費。","offers":{"@type":"Offer","price":"0","priceCurrency":"HKD"},"publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"}},
  {"@type":"SoftwareApplication","name":"默書皇 SpellBee","applicationCategory":"EducationalApplication","operatingSystem":"iOS","url":"https://apps.apple.com/hk/app/id6760842186","description":"粵語、普通話、英文三語默書練習 App：家長入詞語，App 朗讀，小朋友聽住寫。","offers":{"@type":"Offer","price":"0","priceCurrency":"HKD"},"publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"}},
  {"@type":"Book","name":"The Watson Watch: The Case of the Jade Dragon","author":{"@type":"Person","name":"NCAISM"},"isbn":"9798174764033","bookFormat":"https://schema.org/Paperback","inLanguage":"en","numberOfPages":135,"image":"https://ncairay.github.io/spellbee-learning/assets/watson-cover.jpg","url":"https://www.amazon.com/dp/B0HK33S8SW","publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"},"description":"A Hong Kong mystery for readers 9–12. Book One of The Watson Watch."},
- {"@type":"Book","name":"The Watson Watch: The Case of the Pharaoh's Mask","author":{"@type":"Person","name":"NCAISM"},"bookFormat":"https://schema.org/Paperback","inLanguage":"en","numberOfPages":152,"url":"https://www.amazon.com/dp/B0HMFY2Z1B","publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"},"datePublished":"2026-10-08","description":"A Sherlock Holmes locked-room mystery in Egypt, 1923, for readers 9–12. Book Two of The Watson Watch."}
+ {"@type":"Book","name":"The Watson Watch: The Case of the Pharaoh's Mask","author":{"@type":"Person","name":"NCAISM"},"bookFormat":"https://schema.org/Paperback","inLanguage":"en","numberOfPages":152,"url":"https://www.amazon.com/dp/B0HMFY2Z1B","publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"},"datePublished":"2026-10-08","description":"A Sherlock Holmes locked-room mystery in Egypt, 1923, for readers 9–12. Book Two of The Watson Watch."},
+ {"@type":"SoftwareApplication","name":"書頭鷹 Owl & Me","alternateName":"書頭鷹","applicationCategory":"EducationalApplication","operatingSystem":"iOS","url":"https://apps.apple.com/hk/app/id6835703402","description":"香港小學溫習安排 App：家長影低課文，按第 1、3、7 日排溫習；用配對碼連接小朋友裝置。","offers":{"@type":"Offer","price":"0","priceCurrency":"HKD"},"publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"}},
+ {"@type":"Book","name":"The Watson Watch: The Pirate Who Kept His Word","author":{"@type":"Person","name":"NCAISM"},"bookFormat":"https://schema.org/EBook","inLanguage":"en","url":"https://www.amazon.com/dp/B0HSNF4TLF","publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"},"datePublished":"2026-12-01","description":"A Sherlock Holmes mystery on Hong Kong waters in 1810 for readers 9–12. Book Four of The Watson Watch."},
+ {"@type":"Book","name":"The Watson Watch: The Seat That Was Sold Twice","author":{"@type":"Person","name":"NCAISM"},"bookFormat":"https://schema.org/EBook","inLanguage":"en","url":"https://www.amazon.com/dp/B0HVR39SSF","publisher":{"@id":"https://ncairay.github.io/spellbee-learning/#org"},"datePublished":"2026-12-12","description":"A Sherlock Holmes mystery at Cape Kennedy in 1969 for readers 9–12. Book Five of The Watson Watch."}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,6 +52,13 @@ const CONFIG = {
   EXAMPAPER_ANDROID:"https://play.google.com/store/apps/details?id=hk.ncaism.exampaper",   // 出卷皇 Google Play
   SPELLBEE_IOS:     "https://apps.apple.com/hk/app/id6760842186",   // 默書皇 App Store
   SPELLBEE_ANDROID: "",
+  OWL_IOS:          "https://apps.apple.com/hk/app/id6835703402",   // 書頭鷹 App Store
+  BOOK4_KINDLE:     "https://www.amazon.com/dp/B0HSNF4TLF",
+  BOOK4_PAPERBACK:  "https://www.amazon.com/dp/B0HTDNTQ63",
+  BOOK4_GOOGLE:     "https://play.google.com/store/books/details?id=MQc-EgAAQBAJ",
+  BOOK5_KINDLE:     "https://www.amazon.com/dp/B0HVR39SSF",
+  BOOK5_PAPERBACK:  "https://www.amazon.com/dp/B0HVTYH424",
+  BOOK5_GOOGLE:     "https://play.google.com/store/books/details?id=Uwc-EgAAQBAJ",
   SOCIAL: { instagram: "https://www.instagram.com/ncairay/", facebook: "https://www.facebook.com/spellbeelearning", threads: "", x: "", youtube: "" }  // ← 開咗帳戶就填
 };
 </script>
@@ -119,6 +129,9 @@ const CONFIG = {
   .flag.sb{border-color:var(--jade)}
   .flag.sb .pill{background:var(--jade);color:#fff}
   .flag.sb .tag{color:var(--jade)}
+  .flag.owl{border-color:#1e3a5f}
+  .flag.owl .pill{background:#1e3a5f;color:#fff}
+  .flag.owl .tag{color:#1e3a5f}
   .pill{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;font-size:13px;letter-spacing:.08em;padding:4px 12px;border-radius:999px;font-family:"Baloo 2",sans-serif}
   .approw{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
   .approw .card{display:flex;gap:16px;align-items:flex-start}
@@ -177,7 +190,7 @@ const CONFIG = {
 
 <header class="hero" id="watson"><div class="wrap">
   <div>
-    <div class="kicker"><span class="en">Book One of twelve · Book Two out now</span><span class="zh">全系列十二集 · 第一集 · 第二集已出</span></div>
+    <div class="kicker"><span class="en">Book One of twelve · Books 1–5 out now</span><span class="zh">全系列十二集 · 第一至五集已出</span></div>
     <h1>The Watson Watch</h1>
     <h2>The Case of the Jade Dragon</h2>
     <p class="hook en"><b>A shop that robbed itself. A camera that saw everything and knew nothing. A detective who has been bored for a hundred and thirty-one years.</b><br>Sam Wong-Watson is eleven, lives above her family's noodle stall in Sai Ying Pun, and writes down things that don't add up. On the night of the typhoon she finds a silver pocket watch in an old trunk and steps out of her storeroom into London, 1895. A Hong Kong mystery for readers 9–12.</p>
@@ -189,8 +202,8 @@ const CONFIG = {
 </div></header>
 
 <section class="apps" id="apps"><div class="wrap">
-  <h2 class="t"><span class="en">Our apps for Hong Kong families</span><span class="zh">香港家長嘅兩件工具</span></h2>
-  <p class="sub"><span class="en">Made by the same small team, for the same kids. No accounts, no data collected.</span><span class="zh">同一班人做，畀同一班小朋友用。唔使開戶口，唔收集小朋友資料。</span></p>
+  <h2 class="t"><span class="en">Our apps for Hong Kong families</span><span class="zh">香港家長嘅三件工具</span></h2>
+  <p class="sub"><span class="en">Made by the same small team, for the same kids.</span><span class="zh">同一班人做，畀同一班小朋友用。</span></p>
   <div class="flag">
     <div>
       <span class="pill"><span class="en">FLAGSHIP</span><span class="zh">品牌王牌</span></span>
@@ -227,8 +240,27 @@ const CONFIG = {
     </div>
     <div class="shots"><img src="assets/spellbee-shot1.jpg" alt=""><img src="assets/spellbee-shot2.jpg" alt=""></div>
   </div>
+  <div class="flag owl" style="margin-top:22px">
+    <div>
+      <span class="pill"><span class="en">NEW</span><span class="zh">新登場</span></span>
+      <img class="icon" src="assets/owl-icon.png" alt="書頭鷹" style="margin-top:14px">
+      <h3>書頭鷹 Owl &amp; Me</h3>
+      <div class="tag"><span class="en">Plan your child's revision before tests and exams</span><span class="zh">測驗考試溫習安排 · 小學溫習 App</span></div>
+      <p class="en">Tests and exams coming up, and not sure how to plan your child's revision? 書頭鷹 helps you set it up: pick the subject, the days and the study time. Photograph the lesson text and it arranges the revision. Pair the child's device with a pairing code, no email needed. When the child finishes, they confirm and can collect stamps.</p>
+      <p class="zh"><b>測驗考試，安排小朋友溫習困難嗎？</b>書頭鷹幫你安排：揀科目、揀日子、揀溫習時間。影低課文，幫你安排。用配對碼連接小朋友裝置，唔使開電郵。小朋友溫完就確認，可以儲印仔。</p>
+      <ul>
+        <li><span class="en">Parents photograph the lesson text; revision is arranged over days 1, 3 and 7</span><span class="zh">家長影低課文，按第 1、3、7 日排溫習</span></li>
+        <li><span class="en">Text is recognised on the device; photos are not uploaded</span><span class="zh">機內辨識課文，相片不上傳</span></li>
+        <li><span class="en">Connect the child's device with a pairing code, no email account needed for the child</span><span class="zh">用配對碼連接小朋友裝置，唔使為小朋友開電郵帳戶</span></li>
+        <li><span class="en">Up to 3 children per family</span><span class="zh">每家庭最多 3 名小朋友</span></li>
+      </ul>
+      <p class="fine" style="margin:0 0 12px"><span class="en">Free download on the App Store (subscribe to Plus for AI features)</span><span class="zh">App Store 免費下載（訂閱 Plus 有 AI 功能）</span></p>
+      <div class="btns" style="margin-top:0" id="owlBtns"></div>
+    </div>
+    <div class="shots"><img src="assets/owl-shot1.jpg" alt=""><img src="assets/owl-shot2.jpg" alt=""></div>
+  </div>
   <div class="approw" style="grid-template-columns:1fr">
-    <div class="card"><img src="assets/watson-cover.jpg" alt="" style="border-radius:6px;width:56px;height:auto"><div><h3>The Watson Watch</h3><p><span class="en">And when the paper is done: a Hong Kong mystery to read for fun. Books 1–2 out now, chapters 1–3 free below.</span><span class="zh">操完卷，就睇本為香港小朋友寫嘅英文偵探小說。第一、二集已出，頭三章免費試閱。</span></p><div class="btns" style="margin-top:12px"><a class="btn ghost" href="#watson"><span class="en">See the book</span><span class="zh">睇本書</span></a></div></div></div>
+    <div class="card"><img src="assets/watson-cover.jpg" alt="" style="border-radius:6px;width:56px;height:auto"><div><h3>The Watson Watch</h3><p><span class="en">And when the paper is done: a Hong Kong mystery to read for fun. Books 1–5 out now, chapters 1–3 of Book One free below.</span><span class="zh">操完卷，就睇本為香港小朋友寫嘅英文偵探小說。第一至五集已出，第一集頭三章免費試閱。</span></p><div class="btns" style="margin-top:12px"><a class="btn ghost" href="#watson"><span class="en">See the book</span><span class="zh">睇本書</span></a></div></div></div>
   </div>
 </div></section>
 
@@ -259,11 +291,25 @@ const CONFIG = {
 
 <section class="band"><div class="wrap">
   <div>
-    <h2 class="t"><span class="en">Twelve hollows. Two filled.</span><span class="zh">錶蓋十二格，而家填咗兩格。</span></h2>
+    <h2 class="t"><span class="en">Twelve hollows. Five filled.</span><span class="zh">錶蓋十二格，而家填咗五格。</span></h2>
     <p class="sub"><span class="en">The watch only opens onto cases nobody ever solved, and it will not take Sam home until one is closed. Each book etches one symbol inside the silver lid. Readers fill the lid with her.</span><span class="zh">隻錶只會開去從來冇人破過嘅案，未破案就唔會帶 Sam 返屋企。每一集喺銀錶蓋刻一個記號，讀者同 Sam 一齊填滿佢。</span></p>
-    <p><span class="en"><b>Book Two is out: The Case of the Pharaoh's Mask.</b> The Valley of the Kings, 1923. Seven padlocks, one steel door, and the gold mask is gone.</span><span class="zh"><b>第二集已出：The Case of the Pharaoh's Mask。</b>1923 年帝王谷，七把鎖、一道鐵閘，金面具不翼而飛。</span></p>
+    <p><span class="en"><b>Books One to Five are out.</b><br>
+      Book One · The Case of the Jade Dragon — Hong Kong, 2026<br>
+      Book Two · The Case of the Pharaoh's Mask — The Valley of the Kings, 1923<br>
+      Book Three · The Thief Who Wasn't There — Neo-Kowloon, 2089<br>
+      Book Four · The Pirate Who Kept His Word — Hong Kong waters, 1810<br>
+      Book Five · The Seat That Was Sold Twice — Cape Kennedy, Florida, 1969
+    </span><span class="zh"><b>第一至五集已出。</b><br>
+      第一集 · The Case of the Jade Dragon — 香港，2026<br>
+      第二集 · The Case of the Pharaoh's Mask — 1923 年帝王谷<br>
+      第三集 · The Thief Who Wasn't There — 2089 年未來九龍<br>
+      第四集 · The Pirate Who Kept His Word — 1810 年香港海面<br>
+      第五集 · The Seat That Was Sold Twice — 1969 年美國 Cape Kennedy
+    </span></p>
     <div class="btns" id="book2Btns"></div>
-    <p class="fine"><span class="en">Book Two reads on its own, but the watch makes more sense after Book One.</span><span class="zh">第二集可以獨立睇，但睇完第一集先會明隻錶。</span></p>
+    <div class="btns" id="book4Btns" style="margin-top:10px"></div>
+    <div class="btns" id="book5Btns" style="margin-top:10px"></div>
+    <p class="fine"><span class="en">Each book reads on its own, but the watch makes more sense if you start from Book One.</span><span class="zh">每集可以獨立睇，但由第一集開始睇會更明白隻錶。</span></p>
   </div>
   <img src="assets/era-map.png" alt="Where the watch has been — the series map">
 </div></section>
@@ -297,10 +343,10 @@ const CONFIG = {
 <section id="notify"><div class="wrap">
   <div class="notify">
     <div>
-      <h2 class="t" style="font-size:28px"><span class="en">Want to know when Book Three is out?</span><span class="zh">想知第三集幾時出？</span></h2>
+      <h2 class="t" style="font-size:28px"><span class="en">Want to know when the next book is out?</span><span class="zh">想知下一集幾時出？</span></h2>
       <p class="sub" style="margin-bottom:0"><span class="en">One email when the next case opens, plus the occasional free chapter. Nothing else.</span><span class="zh">下一單案開檔時一封 email，間中送免費章節。冇其他嘢。</span></p>
     </div>
-    <a class="btn" id="notifyBtn" href="#"><span class="en">Tell me when Book 3 is out</span><span class="zh">Book 3 出街通知我</span></a>
+    <a class="btn" id="notifyBtn" href="#"><span class="en">Tell me when the next book is out</span><span class="zh">下一集出街通知我</span></a>
   </div>
 </div></section>
 
@@ -316,7 +362,7 @@ const CONFIG = {
 
 <section id="about" style="padding-top:0"><div class="wrap">
   <h2 class="t"><span class="en">About SpellBee Learning</span><span class="zh">關於 SpellBee Learning</span></h2>
-  <p class="sub" style="margin-bottom:0"><span class="en">A small Hong Kong imprint run by NCAISM. We make the 出卷皇 practice-paper app, the 默書皇 SpellBee dictation app, Cantonese learning books and English novels for Hong Kong kids — books that get out of the way of the story. The Watson Watch began as a bedtime question from a Primary 5 reader: what would Sherlock Holmes make of an Octopus card?</span><span class="zh">NCAISM 旗下嘅香港小型出版社。我哋為香港小朋友做出卷皇練習卷 app、默書皇 SpellBee 默書 app、粵語學習書同英文小說，信念係「英文清晰，故事先行」。The Watson Watch 嘅起點係一個小五讀者臨瞓前嘅問題：福爾摩斯會點睇八達通？</span></p>
+  <p class="sub" style="margin-bottom:0"><span class="en">A small Hong Kong imprint run by NCAISM. We make the 出卷皇 practice-paper app, the 默書皇 SpellBee dictation app, the 書頭鷹 Owl &amp; Me revision-planning app, Cantonese learning books and English novels for Hong Kong kids — books that get out of the way of the story. The Watson Watch began as a bedtime question from a Primary 5 reader: what would Sherlock Holmes make of an Octopus card?</span><span class="zh">NCAISM 旗下嘅香港小型出版社。我哋為香港小朋友做出卷皇練習卷 app、默書皇 SpellBee 默書 app、書頭鷹 Owl &amp; Me 溫習安排 app、粵語學習書同英文小說，信念係「英文清晰，故事先行」。The Watson Watch 嘅起點係一個小五讀者臨瞓前嘅問題：福爾摩斯會點睇八達通？</span></p>
 </div></section>
 
 <footer><div class="wrap">
@@ -342,17 +388,20 @@ const CONFIG = {
     (hk? '' : btn(CONFIG.APPLE_BOOKS,'Apple Books','Apple Books','','ghost'))
   ].join('');
   $('#storeNote').innerHTML = hk
-    ? '<span class="en">In Hong Kong the ebook is on Kindle and Google Play (Apple Books does not sell paid books in HK).</span><span class="zh">香港電子書請用 Kindle 或 Google Play（Apple Books 香港區冇得買）。</span>'
+    ? '<span class="en">In Hong Kong the ebook is on Kindle and Google Play.</span><span class="zh">香港電子書請用 Kindle 或 Google Play。</span>'
     : '<span class="en">Also on Apple Books outside Hong Kong, Singapore and Taiwan.</span><span class="zh">香港、新加坡、台灣以外亦有 Apple Books 版。</span>';
   if(!CONFIG.GOOGLE_PLAY) $('#storeNote').innerHTML += '<br><span class="en">Google Play link coming shortly.</span><span class="zh">Google Play link 稍後補上。</span>';
 
   $('#exampaperBtns').innerHTML=[btn(CONFIG.EXAMPAPER_IOS,'Download on the App Store','App Store 下載','iPhone / iPad · 免費'), btn(CONFIG.EXAMPAPER_ANDROID,'Get it on Google Play','Google Play 下載','Android · 免費','ghost')].join('');
   $('#spellbeeBtns').innerHTML=[btn(CONFIG.SPELLBEE_IOS,'Download on the App Store','App Store 下載','iPhone / iPad · 免費'), btn(CONFIG.SPELLBEE_ANDROID,'Android','Android 版','coming soon · 製作中','ghost')].join('');
+  $('#owlBtns').innerHTML=[btn(CONFIG.OWL_IOS,'Download on the App Store','App Store 下載','iPhone / iPad · 免費')].join('');
   $('#samplerBtn').href=CONFIG.SAMPLER_PDF; $('#samplerBtn2').href=CONFIG.SAMPLER_PDF;
   $('#waBtn').href='https://wa.me/'+CONFIG.WHATSAPP+'?text='+encodeURIComponent('你好，我想買書：\n書名／數量：\n順豐站或智能櫃地址：');
   $('#appLink').href=CONFIG.APP_PAGE; $('#mailLink').href='mailto:'+CONFIG.EMAIL; $('#mailLink').textContent=CONFIG.EMAIL;
   $('#book2Btns').innerHTML=[btn(CONFIG.BOOK2_PAPERBACK,'Book 2 paperback on Amazon','第二集 Amazon 平裝','US$9.99 · 152 pages'), btn(CONFIG.BOOK2_KINDLE,'Book 2 on Kindle','第二集 Kindle','US$4.99 · free on Kindle Unlimited','ghost')].join('');
-  $('#notifyBtn').href = CONFIG.NOTIFY_FORM || ('mailto:'+CONFIG.EMAIL+'?subject='+encodeURIComponent('Tell me when The Watson Watch Book 3 is out'));
+  $('#book4Btns').innerHTML=[btn(CONFIG.BOOK4_PAPERBACK,'Book 4 paperback on Amazon','第四集 Amazon 平裝',''), btn(CONFIG.BOOK4_KINDLE,'Book 4 on Kindle','第四集 Kindle','US$4.99','ghost'), btn(CONFIG.BOOK4_GOOGLE,'Book 4 on Google Play','第四集 Google Play','','ghost')].join('');
+  $('#book5Btns').innerHTML=[btn(CONFIG.BOOK5_PAPERBACK,'Book 5 paperback on Amazon','第五集 Amazon 平裝',''), btn(CONFIG.BOOK5_KINDLE,'Book 5 on Kindle','第五集 Kindle','US$4.99','ghost'), btn(CONFIG.BOOK5_GOOGLE,'Book 5 on Google Play','第五集 Google Play','','ghost')].join('');
+  $('#notifyBtn').href = CONFIG.NOTIFY_FORM || ('mailto:'+CONFIG.EMAIL+'?subject='+encodeURIComponent('Tell me when the next Watson Watch book is out'));
   if(CONFIG.NOTIFY_FORM){ $('#notifyBtn').target='_blank'; }
   $('#reviewCopyBtn').href='mailto:'+CONFIG.EMAIL+'?subject='+encodeURIComponent('Review copy request — The Watson Watch')+'&body='+encodeURIComponent('School / library:\nName:\nAddress for a paperback:\n');
 
