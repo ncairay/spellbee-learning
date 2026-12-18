@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>出卷皇 ExamPaper King — 下載</title>
-<meta name="description" content="出卷皇：小學練習卷生成器，小三至小六，中英數一分鐘出一份新卷連答案卷。">
+<meta name="description" content="出卷皇：小學練習卷生成器，小三至小六，中英數一分鐘出一份新卷連答案卷。iOS 加強版可喺手機或 iPad 逐題作答，選擇題、重組句子等即時對答案。">
 
 <!-- ============================================================
      ⚙️ 唯一需要改嘅地方 — 全部設定集中喺呢度
@@ -55,6 +55,8 @@ const CONFIG = {
     cursor:default; font-weight:600;
   }
   .sub{font-size:13px; font-weight:400; opacity:.75; display:block; margin-top:3px}
+  .iosnote{font-size:13.5px; color:var(--ink); background:#F7F1DE; border-radius:12px; padding:10px 12px; margin:0 0 16px; line-height:1.55; text-align:left}
+  .iosnote .en{display:block}
   .note{margin-top:22px; font-size:13px; color:var(--muted); line-height:1.6}
   .en{font-size:13px; color:var(--muted); margin-top:2px}
   .redirecting{font-size:14px; color:var(--muted); margin-bottom:16px; display:none}
@@ -68,6 +70,8 @@ const CONFIG = {
     一分鐘一份新卷・小三至小六
     <div class="en">Primary practice paper generator</div>
   </div>
+
+  <p class="iosnote">加強版（iOS）：除咗印 PDF，可喺手機或 iPad 逐題作答，選擇題、重組句子等即時對答案。<span class="en">Enhanced version (iOS): answer on screen on iPhone or iPad. Multiple-choice and sentence reordering are marked straight away.</span></p>
 
   <div class="redirecting" id="redir">正在為你開啟 App Store…</div>
   <div id="buttons"></div>
